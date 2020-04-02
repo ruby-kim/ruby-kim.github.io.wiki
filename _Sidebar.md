@@ -1,8 +1,8 @@
 ## Reference
-* [Hexo][설치, 글작성, 배포, 테마적용]
-* [Reference][참고사항]
-* [Etc][기타사항]
+* [설치, 글작성, 배포, 테마적용][Hexo]
+* [참고][Reference]
+* [기타][Etc]
 
-[설치, 글작성, 배포, 테마적용]: https://github.com/kimkyeongnam.github.io/wiki/Hexo
-[참고사항]: https://github.com/kimkyeongnam.github.io/wiki/Reference
-[기타사항]: https://github.com/kimkyeongnam.github.io/wiki/Etc
+[Hexo]: https://github.com/kimkyeongnam/kimkyeongnam.github.io/wiki/%EC%84%A4%EC%B9%98,-%EA%B8%80-%EC%9E%91%EC%84%B1,-%EB%B0%B0%ED%8F%AC,-%ED%85%8C%EB%A7%88%EC%A0%81%EC%9A%A9
+[Reference]: https://github.com/kimkyeongnam.github.io/wiki/참고
+[Etc]: https://github.com/kimkyeongnam.github.io/wiki/기타
