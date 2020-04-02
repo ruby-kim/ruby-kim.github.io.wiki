@@ -1,4 +1,4 @@
-## Reference
+## Menu
 * [설치, 글작성, 배포, 테마적용][Hexo]
 * [참고][Reference]
 * [기타][Etc]
