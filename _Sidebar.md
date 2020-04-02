@@ -1,8 +1,8 @@
-# My menu
-* [Home][home]
-* [Technical documentation][techdocs]
-* [User manual][usermanual]
+# Reference
+* [Hexo][설치, 글작성, 배포, 테마적용]
+* [Reference][참고사항]
+* [Etc][기타사항]
 
-[home]: https://github.com/myproject/wiki/Home
-[techdocs]: https://github.com/myproject/wiki/Technical-documentation
-[usermanual]: https://github.com/myproject/wiki/User-manual
+[Hexo]: https://github.com/kimkyeongnam.github.io/wiki/Hexo
+[Etc]: https://github.com/kimkyeongnam.github.io/wiki/Reference
+[Etc]: https://github.com/kimkyeongnam.github.io/wiki/Etc
