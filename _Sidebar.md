@@ -1,8 +1,8 @@
 ## Menu
 1. [설치, 글작성, 배포,<br>테마적용][Hexo]
 2. [테마 종류][theme]
-2. [추가기능][add_feature]
-3. [기타][reference]
+3. [추가기능][add_feature]
+4. [기타][reference]
 
 [Hexo]: https://github.com/kimkyeongnam/kimkyeongnam.github.io/wiki/%EC%84%A4%EC%B9%98,-%EA%B8%80-%EC%9E%91%EC%84%B1,-%EB%B0%B0%ED%8F%AC,-%ED%85%8C%EB%A7%88%EC%A0%81%EC%9A%A9
 [theme]: https://github.com/kimkyeongnam/kimkyeongnam.github.io/wiki/%ED%85%8C%EB%A7%88-%EC%A2%85%EB%A5%98
