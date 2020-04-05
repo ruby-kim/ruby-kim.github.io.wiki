@@ -60,8 +60,21 @@
         client_secret: github oauth 발급 참고
     ```
 
-### [Gitalk](https://github.com/gitalk/gitalk)
-  * Gitment랑 비슷함
+### [Gitalk](https://github.com/gitalk/gitalk) : 현재 사용
+  * Gitment랑 동작 원리가 똑같음. 그냥 다자인만 조금 다름
+  * icarus 폴더의 _config.yml 변경
+    ```yml
+    comment:
+        # Name of the comment plugin 
+        type: gitment
+        owner: kimkyeongnam
+        repo: kimkyeongnam.github.io
+        client_id: github oauth 발급 참고
+        client_secret: github oauth 발급 참고
+        admin: kimkyeongnam
+    ```
+  * ```Related Issues not found```라는 에러가 난다면, 당황하지 말고 ```Login with Github```버튼을 눌러주자.<br>
+    localhost가 아닌 deploy 상태에서 해야 먹히는 듯
 
 <br><br>
 
