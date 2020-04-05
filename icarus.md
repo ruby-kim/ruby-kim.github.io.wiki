@@ -38,8 +38,8 @@
         shortname: kyeongnam_kim
     ```
 ### ~~[Gitment](https://github.com/imsun/gitment#options) (사용 x)~~
-  * 현재 해결책이 나오지 않음. 몇 개 나오긴 하는데 전부 서버 만료로 적용해도 안됨
-  * 기존 icarus 파일을 이용하면 에러 발생(object ProgressEvent, Comments Not Initialized): 해당 테마를 만든 곳의 서버가 만료되어서 그런 것
+  * **현재 해결책이 나오지 않음. 검색하면 솔루션이 몇 개 나오긴 하는데 전부 서버 만료로 적용해도 안됨**
+  * 기존 icarus 파일을 이용하면 에러 발생```object ProgressEvent```, ```Comments Not Initialized```<br>: 해당 테마를 만든 곳의 서버가 만료되어서 그런 것
   * icarus 폴더의 layout/comment/gitment.ejs의 내용 변경
     ```ejs
     <link rel="stylesheet" href="https://imsun.github.io/gitment/style/default.css">
@@ -61,7 +61,7 @@
     ```
 
 ### [Gitalk](https://github.com/gitalk/gitalk) : 현재 사용
-  * Gitment랑 동작 원리가 똑같음. 그냥 다자인만 조금 다름
+  * Gitment랑 동작 원리가 똑같음. 그냥 다자인만 조금 다름 ~~그럼 gitment 안되면 같이 실패해야지 왜 되는건데~~
   * icarus 폴더의 _config.yml 변경
     ```yml
     comment:
@@ -73,7 +73,7 @@
         client_secret: github oauth 발급 참고
         admin: kimkyeongnam
     ```
-  * ```Related Issues not found```라는 에러가 난다면, 당황하지 말고 ```Login with Github```버튼을 눌러주자.<br>
+  * ```Related Issues not found```라는 에러가 난다면 ```Login with Github```버튼을 눌러주자.<br>
     localhost가 아닌 deploy 상태에서 해야 먹히는 듯
 
 <br><br>
