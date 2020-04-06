@@ -2,6 +2,27 @@
   * demo: https://blog.zhangruipeng.me/hexo-theme-icarus/
 <br><br><br>
 
+## npm install
+실행했을 때 다음 메세지가 난다면 추가적으로 npm을 설치해주자
+```
+npm WARN hexo-theme-icarus@3.0.0 requires a peer of bulma-stylus@0.8.0 but none is installed. You must install peer dependencies yourself.
+npm WARN hexo-theme-icarus@3.0.0 requires a peer of hexo@^4.2.0 but none is installed. You must install peer dependencies yourself.
+npm WARN hexo-theme-icarus@3.0.0 requires a peer of hexo-component-inferno@^0.2.0 but none is installed. You must install peer dependencies yourself.
+npm WARN hexo-theme-icarus@3.0.0 requires a peer of hexo-log@^1.0.0 but none is installed. You must install peer dependencies yourself.
+npm WARN hexo-theme-icarus@3.0.0 requires a peer of hexo-pagination@^1.0.0 but none is installed. You must install peer dependencies yourself.
+npm WARN hexo-theme-icarus@3.0.0 requires a peer of hexo-renderer-inferno@^0.1.3 but none is installed. You must install peer dependencies yourself.
+npm WARN hexo-theme-icarus@3.0.0 requires a peer of hexo-renderer-stylus@^1.1.0 but none is installed. You must install peer dependencies yourself.
+npm WARN hexo-theme-icarus@3.0.0 requires a peer of inferno@^7.3.3 but none is installed. You must install peer dependencies yourself.
+npm WARN hexo-theme-icarus@3.0.0 requires a peer of inferno-create-element@^7.3.3 but none is installed. You must install peer dependencies yourself.
+npm WARN hexo-theme-icarus@3.0.0 requires a peer of semver@>=5.0.0 but none is installed. You must install peer dependencies yourself.
+
+```
+```npm
+# npm install --save 설치할거
+npm install --save bulma-stylus@0.8.0 hexo-component-inferno@^0.2.0 hexo-renderer-inferno@^0.1.3 inferno@^7.3.3 inferno-create-element@^7.3.3
+```
+<br><br>
+
 ## comment
 ### [Disqus](https://disqus.com/)
   * 기존 icarus 파일을 이용하면 <br>```We were unable to load Disqus. If you are a moderator please see our troubleshooting guide.```라는 에러 발생
@@ -78,7 +99,7 @@
 
 <br><br>
 
-## 수학공식
+## MathJax
 ### [Hexo Filter MathJax](https://github.com/stevenjoezhang/hexo-filter-mathjax)
   * Markdown으로 공식 쓸 수 있도록 지원해줌
 
