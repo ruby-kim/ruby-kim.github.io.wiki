@@ -3,6 +3,14 @@
 <br><br><br>
 
 ## npm install
+### 기본 plugin: icarus 폴더에서 입력
+```npm
+npm install cheerio
+npm install hexo-deployer-git --save
+npm install share-this --save
+```
+
+
 실행했을 때 다음 메세지가 난다면 추가적으로 npm을 설치해주자
 ```
 npm WARN hexo-theme-icarus@3.0.0 requires a peer of bulma-stylus@0.8.0 but none is installed. You must install peer dependencies yourself.
