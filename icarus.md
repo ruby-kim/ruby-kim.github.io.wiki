@@ -95,7 +95,7 @@ npm install --save bulma-stylus@0.8.0 hexo-component-inferno@^0.2.0 hexo-rendere
     ```yml
     comment:
         # Name of the comment plugin 
-        type: gitment
+        type: gitalk
         owner: kimkyeongnam
         repo: kimkyeongnam.github.io
         client_id: github oauth 발급 참고
