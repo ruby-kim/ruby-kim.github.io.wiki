@@ -5,7 +5,7 @@
 ## npm install
 ### 기본 plugin: icarus 폴더에서 입력
 ```npm
-npm install cheerio
+npm install cheerio --save
 npm install hexo-deployer-git --save
 npm install share-this --save
 ```
