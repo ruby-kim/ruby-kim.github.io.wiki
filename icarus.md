@@ -112,3 +112,7 @@ npm install --save bulma-stylus@0.8.0 hexo-component-inferno@^0.2.0 hexo-rendere
   * Markdown으로 공식 쓸 수 있도록 지원해줌
 
 <br><br>
+
+## [FeedBurner](https://feedburner.google.com/)
+  * xml 파일에서 에러가 날 시, <디렉토리명>/source/rss/atom.xml을 생성 후 feedburner에 접속해서 구독 설정하면 됨<br>
+    (다만 클라이언트 번호가 잘보여서.. 이거 이렇게 나둬도 되나 싶은데 일단 이렇게 하면 구독설정 할 수 있음)
