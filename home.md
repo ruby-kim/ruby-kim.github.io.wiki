@@ -1,5 +1,1 @@
-hexo blog를 사용하면서<br>
-전반적인 사용법 및 자주 일어나는 오류에 대한 대처방안을 정리했습니다.<br><br>
-
-혹시 글 읽으면서 궁금하신 점 있으시면<br>
-issue 하나 파셔서 질문해주세요~~ :-)
+Hexo blog 설치 및 세팅법: https://ruby-kim.github.io/2022/04/07/Hexo/Install/
